@@ -1,0 +1,217 @@
+{
+  "dataset": {
+    "name": "scikit-learn breast cancer (Wisconsin)",
+    "n_samples": 569,
+    "n_features": 30,
+    "positive_class": "malignant",
+    "malignant_fraction": 0.37258347978910367,
+    "n_train": 455,
+    "n_test": 114
+  },
+  "models": {
+    "logistic_regression": {
+      "cv_roc_auc_mean": 0.9957688338493291,
+      "cv_roc_auc_std": 0.004665698474904977,
+      "cv_f1_mean": 0.9640480895915677,
+      "cv_f1_std": 0.020700447685741707,
+      "test": {
+        "accuracy": 0.9649122807017544,
+        "precision": 0.975,
+        "recall": 0.9285714285714286,
+        "f1": 0.9512195121951219,
+        "roc_auc": 0.996031746031746,
+        "confusion_matrix": [
+          [
+            71,
+            1
+          ],
+          [
+            3,
+            39
+          ]
+        ]
+      },
+      "threshold_sweep": [
+        {
+          "threshold": 0.3,
+          "precision": 0.9761904761904762,
+          "recall": 0.9761904761904762,
+          "f1": 0.9761904761904762
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.975,
+          "recall": 0.9285714285714286,
+          "f1": 0.9512195121951219
+        },
+        {
+          "threshold": 0.7,
+          "precision": 1.0,
+          "recall": 0.9047619047619048,
+          "f1": 0.95
+        }
+      ],
+      "permutation_importance_top10": [
+        {
+          "feature": "worst symmetry",
+          "importance_mean": 0.009970238095238126,
+          "importance_std": 0.002717431147108725
+        },
+        {
+          "feature": "worst texture",
+          "importance_mean": 0.008862433862433877,
+          "importance_std": 0.004190220651179135
+        },
+        {
+          "feature": "worst concavity",
+          "importance_mean": 0.007870370370370389,
+          "importance_std": 0.0026591085308167767
+        },
+        {
+          "feature": "worst concave points",
+          "importance_mean": 0.002992724867724872,
+          "importance_std": 0.0015632652936737569
+        },
+        {
+          "feature": "mean concave points",
+          "importance_mean": 0.002943121693121703,
+          "importance_std": 0.0022716593248142247
+        },
+        {
+          "feature": "mean concavity",
+          "importance_mean": 0.0027447089947090163,
+          "importance_std": 0.0018562754233711841
+        },
+        {
+          "feature": "worst radius",
+          "importance_mean": 0.0022486772486772443,
+          "importance_std": 0.0017579409867727403
+        },
+        {
+          "feature": "worst area",
+          "importance_mean": 0.0017030423280423369,
+          "importance_std": 0.0015307489318464457
+        },
+        {
+          "feature": "texture error",
+          "importance_mean": 0.0015046296296296557,
+          "importance_std": 0.0007718214296946908
+        },
+        {
+          "feature": "worst perimeter",
+          "importance_mean": 0.0014550264550264758,
+          "importance_std": 0.001423878977619774
+        }
+      ]
+    },
+    "random_forest": {
+      "cv_roc_auc_mean": 0.9879772961816305,
+      "cv_roc_auc_std": 0.007281943183619433,
+      "cv_f1_mean": 0.9461476442657494,
+      "cv_f1_std": 0.022608899667129152,
+      "test": {
+        "accuracy": 0.9736842105263158,
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "f1": 0.9629629629629629,
+        "roc_auc": 0.9943783068783069,
+        "confusion_matrix": [
+          [
+            72,
+            0
+          ],
+          [
+            3,
+            39
+          ]
+        ]
+      },
+      "threshold_sweep": [
+        {
+          "threshold": 0.3,
+          "precision": 0.9512195121951219,
+          "recall": 0.9285714285714286,
+          "f1": 0.9397590361445783
+        },
+        {
+          "threshold": 0.5,
+          "precision": 1.0,
+          "recall": 0.9285714285714286,
+          "f1": 0.9629629629629629
+        },
+        {
+          "threshold": 0.7,
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1": 0.9090909090909091
+        }
+      ],
+      "permutation_importance_top10": [
+        {
+          "feature": "worst area",
+          "importance_mean": 0.01037533068783067,
+          "importance_std": 0.006057068048597104
+        },
+        {
+          "feature": "worst concave points",
+          "importance_mean": 0.0083664021164021,
+          "importance_std": 0.004265552569892843
+        },
+        {
+          "feature": "worst perimeter",
+          "importance_mean": 0.006010251322751325,
+          "importance_std": 0.004514608047349258
+        },
+        {
+          "feature": "worst radius",
+          "importance_mean": 0.005249669312169298,
+          "importance_std": 0.003775448277926946
+        },
+        {
+          "feature": "area error",
+          "importance_mean": 0.003174603174603169,
+          "importance_std": 0.0024049441581450574
+        },
+        {
+          "feature": "mean concave points",
+          "importance_mean": 0.0017443783068782914,
+          "importance_std": 0.0024610568409891135
+        },
+        {
+          "feature": "worst texture",
+          "importance_mean": 0.0015294312169311986,
+          "importance_std": 0.0008668737230734777
+        },
+        {
+          "feature": "mean texture",
+          "importance_mean": 0.0012235449735449543,
+          "importance_std": 0.0006106542762109485
+        },
+        {
+          "feature": "mean area",
+          "importance_mean": 0.0011574074074073959,
+          "importance_std": 0.0017380783764573914
+        },
+        {
+          "feature": "worst concavity",
+          "importance_mean": 0.0009672619047618903,
+          "importance_std": 0.0011811100453338105
+        }
+      ]
+    }
+  },
+  "leakage_demo_real_data": {
+    "k_features": 10,
+    "honest_test_roc_auc": 0.9973544973544974,
+    "leaky_test_roc_auc": 0.9973544973544974,
+    "inflation": 0.0
+  },
+  "leakage_demo_noise": {
+    "n_samples": 200,
+    "n_features": 500,
+    "k_features": 10,
+    "honest_cv_roc_auc": 0.47865870986075587,
+    "leaky_cv_roc_auc": 0.7257123666330828,
+    "inflation": 0.24705365677232693
+  }
+}

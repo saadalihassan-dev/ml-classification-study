@@ -1,0 +1,7 @@
+# ML classification study — dependencies
+# Developed and verified with: scikit-learn 1.9.1, NumPy 2.5.5,
+# matplotlib 3.11.2, pytest 9.2.0 (Python 3.12).
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+pytest>=8.0

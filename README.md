@@ -6,7 +6,6 @@ easy; getting them *honestly* is the point. Every number below comes from
 running `run_study.py` with a fixed seed (42) and a fixed split, and the
 full machine-readable output is in [`results/metrics.json`](results/metrics.json).
 
-This is also a learning project: `LEARN.md` teaches each concept through
 the code, including a deliberate demonstration of how data leakage
 manufactures fake performance.
 
@@ -135,7 +134,6 @@ src/plotting.py       ROC / confusion matrix / importance figures
 tests/test_study.py   pipeline, metric-floor, and leakage-direction tests
 figures/              generated PNGs
 results/metrics.json  full numeric output of the run
-LEARN.md              concept walkthrough + interview Q&A
 ```
 
 ## Limitations (stated plainly)
